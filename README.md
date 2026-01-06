@@ -3,14 +3,14 @@
 This project implements different algorithms for computing Fibonacci numbers and compares their performance.
 It includes:
 
-an iterative 
+* an iterative 
 𝑂
 (
 𝑛
 )
 O(n) version,
 
-a matrix-exponentiation 
+* a matrix-exponentiation 
 𝑂
 (
 log
@@ -19,9 +19,9 @@ log
 )
 O(logn) version,
 
-a calculation using Binet’s formula,
+* a calculation using Binet’s formula,
 
-simple timing tests to show performance differences.
+* simple timing tests to show performance differences.
 
 The program lets you choose the algorithm, prints results, and verifies correctness by comparing against Binet’s formula.
 
